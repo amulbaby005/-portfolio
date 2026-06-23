@@ -1,0 +1,197 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+:root{
+--primary:#ff5a00;
+--bg:#ffffff;
+--text:#222;
+--card:#f5f5f5;
+}
+
+.dark{
+--bg:#111;
+--text:#fff;
+--card:#1d1d1d;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+transition:0.4s;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:var(--bg);
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:var(--primary);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:var(--text);
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:var(--primary);
+}
+
+#themeBtn{
+border:none;
+background:var(--primary);
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+color:white;
+}
+
+section{
+padding:120px 10%;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+color:var(--primary);
+}
+
+.hero h2{
+margin:15px 0;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:var(--primary);
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin-top:20px;
+}
+
+h2{
+margin-bottom:20px;
+color:var(--primary);
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.bar{
+height:10px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:var(--primary);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--card);
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.contact-box{
+margin-bottom:20px;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+background:var(--card);
+border-radius:8px;
+}
+
+form button{
+padding:12px 25px;
+background:var(--primary);
+color:white;
+border:none;
+border-radius:25px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:var(--card);
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
